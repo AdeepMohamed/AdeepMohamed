@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e1b4b,100:0f766e&height=210&section=header&text=ADEEP%20MOHAMED%20P&fontSize=46&fontColor=e2e8f0&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Engineer%20%E2%80%A2%203D%20Web%20%26%20Full-Stack%20Builder&descSize=17&descAlignY=62&animation=fadeIn" alt="Adeep Mohamed P Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e1b4b,100:0f766e&height=210&section=header&text=ADEEP%20MOHAMED%20P&fontSize=46&fontColor=e2e8f0&fontAlignY=38&desc=AI%20%E2%80%A2%20Data%20Science%20%E2%80%A2%203D%20Web%20%E2%80%A2%20Full-Stack&descSize=17&descAlignY=62" alt="Adeep Mohamed P Banner" />
 
 <!-- Dynamic Typing Subtitle -->
 <a href="https://portfolio-five-nu-17r9maetjb.vercel.app">
@@ -110,12 +110,12 @@ class AdeepMohamed:
 ### GitHub Telemetry
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=AdeepMohamed&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=2dd4bf&icon_color=a78bfa" alt="AdeepMohamed GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=AdeepMohamed&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=2dd4bf" alt="Top Languages" />
+  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AdeepMohamed&theme=tokyonight" alt="Profile Details" />
+  <br/>
+  <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AdeepMohamed&theme=tokyonight" alt="GitHub Stats" />
+  <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AdeepMohamed&theme=tokyonight" alt="Repos per Language" />
   <br/>
   <img src="https://streak-stats.demolab.com/?user=AdeepMohamed&theme=tokyonight&hide_border=true&background=0d1117&ring=2dd4bf&fire=a78bfa&currStreakLabel=2dd4bf" alt="GitHub Streak" />
-  <br/>
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=AdeepMohamed&theme=tokyo-night&bg_color=0d1117&color=2dd4bf&line=a78bfa&point=e2e8f0&area=true&hide_border=true" alt="Contribution Activity Graph" />
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:1e1b4b,100:0d1117&height=110&section=footer" alt="Footer" />
